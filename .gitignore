@@ -1,0 +1,50 @@
+# Raw Telegram exports
+data/raw/
+
+# Private and generated outputs
+outputs/*
+
+# Allow only explicitly public outputs
+!outputs/public/
+!outputs/public/**
+
+# Private working files by name pattern
+*_PRIVATE.*
+*PRIVATE*
+*WITH_TEXT*
+*FOR_YOU_ONLY*
+*LLM_PACKET*
+*id_map*
+*audit*
+
+# Raw export and browser files
+*.html
+*.zip
+
+# Media files
+*.ogg
+*.webm
+*.mp4
+*.mov
+*.tgs
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+# Private workflow scripts
+scripts/*
+
+# Allow only public-safe scripts
+!scripts/09_create_project_codebook.py
+!scripts/13_export_semantic_graph_to_rdf.py
+!scripts/14_export_gephi_files.py
+# Keep local workflow scripts private for now
+scripts/*
+
+# Allow only public-safe scripts for first commit
+!scripts/09_create_project_codebook.py
+!scripts/13_export_semantic_graph_to_rdf.py
+!scripts/14_export_gephi_files.py

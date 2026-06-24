@@ -1,0 +1,2066 @@
+@prefix kg: <https://example.org/telegram-kg/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Annotation Batch 001 Semantic Graph
+# Public no-text RDF/Turtle export.
+# Message IDs and user IDs are hashed for public release.
+# Candidate semantic codes are temporarily auto-approved for prototype purposes.
+
+#################################################################
+# Nodes
+#################################################################
+
+kg:msg_0f3011598680 a kg:Message ;
+    rdfs:label "msg_0f3011598680" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=target" .
+
+kg:user_664099e25527 a kg:User ;
+    rdfs:label "user_664099e25527" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_reported_claim a kg:CommunicativeFunction ;
+    rdfs:label "reported_claim" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:NarrativeFrame_diplomatic_breakthrough a kg:NarrativeFrame ;
+    rdfs:label "diplomatic_breakthrough" ;
+    kg:category "NarrativeFrame" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:PoliticalTarget_trump a kg:PoliticalTarget ;
+    rdfs:label "Trump" ;
+    kg:category "PoliticalTarget" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:PoliticalTarget_iran a kg:PoliticalTarget ;
+    rdfs:label "Iran" ;
+    kg:category "PoliticalTarget" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:PoliticalTarget_ceasefire a kg:PoliticalTarget ;
+    rdfs:label "Ceasefire" ;
+    kg:category "PoliticalTarget" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_9e66c181abd0 a kg:Message ;
+    rdfs:label "msg_9e66c181abd0" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_f09b1d39f922 a kg:User ;
+    rdfs:label "user_f09b1d39f922" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_ridicule a kg:CommunicativeFunction ;
+    rdfs:label "ridicule" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:CommunicativeFunction_insult a kg:CommunicativeFunction ;
+    rdfs:label "insult" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_contempt a kg:AffectiveStance ;
+    rdfs:label "contempt" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:NarrativeFrame_weakness_cowardice a kg:NarrativeFrame ;
+    rdfs:label "weakness_cowardice" ;
+    kg:category "NarrativeFrame" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:PolicyPosition_opposes_ceasefire a kg:PolicyPosition ;
+    rdfs:label "opposes_ceasefire" ;
+    kg:category "PolicyPosition" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_8af9c24091d8 a kg:Message ;
+    rdfs:label "msg_8af9c24091d8" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_01962454923c a kg:User ;
+    rdfs:label "user_01962454923c" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_fba023abfe7a a kg:Message ;
+    rdfs:label "msg_fba023abfe7a" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_5ef0e3c07ba4 a kg:User ;
+    rdfs:label "user_5ef0e3c07ba4" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_b01b521b3509 a kg:Message ;
+    rdfs:label "msg_b01b521b3509" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_a6fb4c680764 a kg:User ;
+    rdfs:label "user_a6fb4c680764" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_moral_condemnation a kg:CommunicativeFunction ;
+    rdfs:label "moral_condemnation" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_anger a kg:AffectiveStance ;
+    rdfs:label "anger" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_disgust a kg:AffectiveStance ;
+    rdfs:label "disgust" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:NarrativeFrame_betrayal_sellout a kg:NarrativeFrame ;
+    rdfs:label "betrayal_sellout" ;
+    kg:category "NarrativeFrame" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_81e37b2d3af1 a kg:Message ;
+    rdfs:label "msg_81e37b2d3af1" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_27715ed5fe1e a kg:User ;
+    rdfs:label "user_27715ed5fe1e" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_d1869dff46e8 a kg:Message ;
+    rdfs:label "msg_d1869dff46e8" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_4275bc53f366 a kg:User ;
+    rdfs:label "user_4275bc53f366" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_50b4e8950d7d a kg:Message ;
+    rdfs:label "msg_50b4e8950d7d" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_92b73beea809 a kg:User ;
+    rdfs:label "user_92b73beea809" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_emotional_rejection a kg:CommunicativeFunction ;
+    rdfs:label "emotional_rejection" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_alarm a kg:AffectiveStance ;
+    rdfs:label "alarm" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_frustration a kg:AffectiveStance ;
+    rdfs:label "frustration" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_2289d68996cb a kg:Message ;
+    rdfs:label "msg_2289d68996cb" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_5fe6dbad789c a kg:User ;
+    rdfs:label "user_5fe6dbad789c" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_14f9c83afefd a kg:Message ;
+    rdfs:label "msg_14f9c83afefd" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_a8aa8287270c a kg:User ;
+    rdfs:label "user_a8aa8287270c" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_f57647b5c3fd a kg:Message ;
+    rdfs:label "msg_f57647b5c3fd" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_958eabf2cb89 a kg:User ;
+    rdfs:label "user_958eabf2cb89" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_750d19579c3b a kg:Message ;
+    rdfs:label "msg_750d19579c3b" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_35765417c238 a kg:User ;
+    rdfs:label "user_35765417c238" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_e05c21f02391 a kg:Message ;
+    rdfs:label "msg_e05c21f02391" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_ac0432182859 a kg:User ;
+    rdfs:label "user_ac0432182859" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_hostile_wish a kg:CommunicativeFunction ;
+    rdfs:label "hostile_wish" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_hatred a kg:AffectiveStance ;
+    rdfs:label "hatred" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_2b080e8865c9 a kg:Message ;
+    rdfs:label "msg_2b080e8865c9" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_f4daa163e06a a kg:User ;
+    rdfs:label "user_f4daa163e06a" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_interpretation a kg:CommunicativeFunction ;
+    rdfs:label "interpretation" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:NarrativeFrame_ultimatum_frame a kg:NarrativeFrame ;
+    rdfs:label "ultimatum_frame" ;
+    kg:category "NarrativeFrame" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_c3c599ebddb8 a kg:Message ;
+    rdfs:label "msg_c3c599ebddb8" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_48d58d92c98f a kg:User ;
+    rdfs:label "user_48d58d92c98f" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:NarrativeFrame_military_force_as_necessary_resolve a kg:NarrativeFrame ;
+    rdfs:label "military_force_as_necessary_resolve" ;
+    kg:category "NarrativeFrame" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:PolicyPosition_supports_attack a kg:PolicyPosition ;
+    rdfs:label "supports_attack" ;
+    kg:category "PolicyPosition" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_802e323d8751 a kg:Message ;
+    rdfs:label "msg_802e323d8751" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_365c449a7c62 a kg:User ;
+    rdfs:label "user_365c449a7c62" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_c4d3ad62fe30 a kg:Message ;
+    rdfs:label "msg_c4d3ad62fe30" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_9ebf45868bd0 a kg:User ;
+    rdfs:label "user_9ebf45868bd0" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_88c49f551626 a kg:Message ;
+    rdfs:label "msg_88c49f551626" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_47cb22e3f703 a kg:User ;
+    rdfs:label "user_47cb22e3f703" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_01ead0590a3a a kg:Message ;
+    rdfs:label "msg_01ead0590a3a" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_02abc0fd24e7 a kg:User ;
+    rdfs:label "user_02abc0fd24e7" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_emergency_question a kg:CommunicativeFunction ;
+    rdfs:label "emergency_question" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:PoliticalTarget_schoolroutine a kg:PoliticalTarget ;
+    rdfs:label "SchoolRoutine" ;
+    kg:category "PoliticalTarget" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_618b1cea9292 a kg:Message ;
+    rdfs:label "msg_618b1cea9292" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_4dfaf9b25088 a kg:User ;
+    rdfs:label "user_4dfaf9b25088" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_sarcasm a kg:CommunicativeFunction ;
+    rdfs:label "sarcasm" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_881ed70ffca7 a kg:Message ;
+    rdfs:label "msg_881ed70ffca7" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_e631e601cbc0 a kg:User ;
+    rdfs:label "user_e631e601cbc0" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_120ebeced984 a kg:Message ;
+    rdfs:label "msg_120ebeced984" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:msg_d53b667e1756 a kg:Message ;
+    rdfs:label "msg_d53b667e1756" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_03af5d943c53 a kg:User ;
+    rdfs:label "user_03af5d943c53" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_54b339827730 a kg:Message ;
+    rdfs:label "msg_54b339827730" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_f18a745d7a3b a kg:User ;
+    rdfs:label "user_f18a745d7a3b" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:CommunicativeFunction_security_claim a kg:CommunicativeFunction ;
+    rdfs:label "security_claim" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:CommunicativeFunction_policy_objection a kg:CommunicativeFunction ;
+    rdfs:label "policy_objection" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:NarrativeFrame_ceasefire_as_security_risk a kg:NarrativeFrame ;
+    rdfs:label "ceasefire_as_security_risk" ;
+    kg:category "NarrativeFrame" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:msg_0c87306fae37 a kg:Message ;
+    rdfs:label "msg_0c87306fae37" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:user_68c7f72007f4 a kg:User ;
+    rdfs:label "user_68c7f72007f4" ;
+    kg:category "Structural" ;
+    kg:publicNote "Anonymized sender hash, re-hashed for public release." .
+
+kg:msg_adc24508f524 a kg:Message ;
+    rdfs:label "msg_adc24508f524" ;
+    kg:category "Structural" ;
+    kg:publicNote "structural_role=direct_reply" .
+
+kg:CommunicativeFunction_accusation a kg:CommunicativeFunction ;
+    rdfs:label "accusation" ;
+    kg:category "CommunicativeFunction" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+kg:AffectiveStance_betrayal a kg:AffectiveStance ;
+    rdfs:label "betrayal" ;
+    kg:category "AffectiveStance" ;
+    kg:publicNote "Candidate code auto-approved for prototype batch." .
+
+#################################################################
+# Core graph triples
+#################################################################
+
+kg:user_664099e25527 kg:authored kg:msg_0f3011598680 .
+kg:msg_0f3011598680 kg:hasCommunicativeFunction kg:CommunicativeFunction_reported_claim .
+kg:msg_0f3011598680 kg:invokesNarrativeFrame kg:NarrativeFrame_diplomatic_breakthrough .
+kg:msg_0f3011598680 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:msg_0f3011598680 kg:targetsActorOrObject kg:PoliticalTarget_iran .
+kg:msg_0f3011598680 kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:user_f09b1d39f922 kg:authored kg:msg_9e66c181abd0 .
+kg:msg_9e66c181abd0 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_9e66c181abd0 kg:hasCommunicativeFunction kg:CommunicativeFunction_ridicule .
+kg:msg_9e66c181abd0 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_9e66c181abd0 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_9e66c181abd0 kg:invokesNarrativeFrame kg:NarrativeFrame_weakness_cowardice .
+kg:msg_9e66c181abd0 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_9e66c181abd0 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_01962454923c kg:authored kg:msg_8af9c24091d8 .
+kg:msg_8af9c24091d8 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_8af9c24091d8 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_8af9c24091d8 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_8af9c24091d8 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_8af9c24091d8 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_5ef0e3c07ba4 kg:authored kg:msg_fba023abfe7a .
+kg:msg_fba023abfe7a kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_fba023abfe7a kg:hasCommunicativeFunction kg:CommunicativeFunction_ridicule .
+kg:msg_fba023abfe7a kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_fba023abfe7a kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_fba023abfe7a kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_fba023abfe7a kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_a6fb4c680764 kg:authored kg:msg_b01b521b3509 .
+kg:msg_b01b521b3509 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_b01b521b3509 kg:hasCommunicativeFunction kg:CommunicativeFunction_moral_condemnation .
+kg:msg_b01b521b3509 kg:expressesAffectiveStance kg:AffectiveStance_anger .
+kg:msg_b01b521b3509 kg:expressesAffectiveStance kg:AffectiveStance_disgust .
+kg:msg_b01b521b3509 kg:invokesNarrativeFrame kg:NarrativeFrame_betrayal_sellout .
+kg:msg_b01b521b3509 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_b01b521b3509 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:msg_b01b521b3509 kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:user_27715ed5fe1e kg:authored kg:msg_81e37b2d3af1 .
+kg:msg_81e37b2d3af1 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_81e37b2d3af1 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_81e37b2d3af1 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_81e37b2d3af1 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_81e37b2d3af1 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_4275bc53f366 kg:authored kg:msg_d1869dff46e8 .
+kg:msg_d1869dff46e8 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_d1869dff46e8 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_d1869dff46e8 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_d1869dff46e8 kg:expressesAffectiveStance kg:AffectiveStance_disgust .
+kg:msg_d1869dff46e8 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_d1869dff46e8 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_92b73beea809 kg:authored kg:msg_50b4e8950d7d .
+kg:msg_50b4e8950d7d kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_50b4e8950d7d kg:hasCommunicativeFunction kg:CommunicativeFunction_emotional_rejection .
+kg:msg_50b4e8950d7d kg:expressesAffectiveStance kg:AffectiveStance_alarm .
+kg:msg_50b4e8950d7d kg:expressesAffectiveStance kg:AffectiveStance_frustration .
+kg:msg_50b4e8950d7d kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_50b4e8950d7d kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:user_5fe6dbad789c kg:authored kg:msg_2289d68996cb .
+kg:msg_2289d68996cb kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_2289d68996cb kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_2289d68996cb kg:expressesAffectiveStance kg:AffectiveStance_anger .
+kg:msg_2289d68996cb kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_2289d68996cb kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_a8aa8287270c kg:authored kg:msg_14f9c83afefd .
+kg:msg_14f9c83afefd kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_14f9c83afefd kg:hasCommunicativeFunction kg:CommunicativeFunction_ridicule .
+kg:msg_14f9c83afefd kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_14f9c83afefd kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_14f9c83afefd kg:invokesNarrativeFrame kg:NarrativeFrame_weakness_cowardice .
+kg:msg_14f9c83afefd kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_14f9c83afefd kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_958eabf2cb89 kg:authored kg:msg_f57647b5c3fd .
+kg:msg_f57647b5c3fd kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_f57647b5c3fd kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_f57647b5c3fd kg:expressesAffectiveStance kg:AffectiveStance_anger .
+kg:msg_f57647b5c3fd kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_f57647b5c3fd kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_f57647b5c3fd kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_35765417c238 kg:authored kg:msg_750d19579c3b .
+kg:msg_750d19579c3b kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_750d19579c3b kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_750d19579c3b kg:expressesAffectiveStance kg:AffectiveStance_anger .
+kg:msg_750d19579c3b kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_750d19579c3b kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_ac0432182859 kg:authored kg:msg_e05c21f02391 .
+kg:msg_e05c21f02391 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_e05c21f02391 kg:hasCommunicativeFunction kg:CommunicativeFunction_hostile_wish .
+kg:msg_e05c21f02391 kg:expressesAffectiveStance kg:AffectiveStance_anger .
+kg:msg_e05c21f02391 kg:expressesAffectiveStance kg:AffectiveStance_hatred .
+kg:msg_e05c21f02391 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_e05c21f02391 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_f4daa163e06a kg:authored kg:msg_2b080e8865c9 .
+kg:msg_2b080e8865c9 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_2b080e8865c9 kg:hasCommunicativeFunction kg:CommunicativeFunction_interpretation .
+kg:msg_2b080e8865c9 kg:invokesNarrativeFrame kg:NarrativeFrame_ultimatum_frame .
+kg:msg_2b080e8865c9 kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:msg_2b080e8865c9 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_48d58d92c98f kg:authored kg:msg_c3c599ebddb8 .
+kg:msg_c3c599ebddb8 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_c3c599ebddb8 kg:hasCommunicativeFunction kg:CommunicativeFunction_ridicule .
+kg:msg_c3c599ebddb8 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_c3c599ebddb8 kg:expressesAffectiveStance kg:AffectiveStance_frustration .
+kg:msg_c3c599ebddb8 kg:invokesNarrativeFrame kg:NarrativeFrame_military_force_as_necessary_resolve .
+kg:msg_c3c599ebddb8 kg:takesPolicyPosition kg:PolicyPosition_supports_attack .
+kg:msg_c3c599ebddb8 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_c3c599ebddb8 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_365c449a7c62 kg:authored kg:msg_802e323d8751 .
+kg:msg_802e323d8751 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_802e323d8751 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_802e323d8751 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_802e323d8751 kg:invokesNarrativeFrame kg:NarrativeFrame_weakness_cowardice .
+kg:msg_802e323d8751 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_802e323d8751 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_9ebf45868bd0 kg:authored kg:msg_c4d3ad62fe30 .
+kg:msg_c4d3ad62fe30 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_c4d3ad62fe30 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_c4d3ad62fe30 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_c4d3ad62fe30 kg:invokesNarrativeFrame kg:NarrativeFrame_weakness_cowardice .
+kg:msg_c4d3ad62fe30 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_c4d3ad62fe30 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_47cb22e3f703 kg:authored kg:msg_88c49f551626 .
+kg:msg_88c49f551626 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_88c49f551626 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_88c49f551626 kg:expressesAffectiveStance kg:AffectiveStance_disgust .
+kg:msg_88c49f551626 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_88c49f551626 kg:invokesNarrativeFrame kg:NarrativeFrame_weakness_cowardice .
+kg:msg_88c49f551626 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_88c49f551626 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_02abc0fd24e7 kg:authored kg:msg_01ead0590a3a .
+kg:msg_01ead0590a3a kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_01ead0590a3a kg:hasCommunicativeFunction kg:CommunicativeFunction_emergency_question .
+kg:msg_01ead0590a3a kg:expressesAffectiveStance kg:AffectiveStance_frustration .
+kg:msg_01ead0590a3a kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:msg_01ead0590a3a kg:targetsActorOrObject kg:PoliticalTarget_schoolroutine .
+kg:user_4dfaf9b25088 kg:authored kg:msg_618b1cea9292 .
+kg:msg_618b1cea9292 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_618b1cea9292 kg:hasCommunicativeFunction kg:CommunicativeFunction_sarcasm .
+kg:msg_618b1cea9292 kg:expressesAffectiveStance kg:AffectiveStance_frustration .
+kg:msg_618b1cea9292 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_618b1cea9292 kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:user_e631e601cbc0 kg:authored kg:msg_881ed70ffca7 .
+kg:msg_881ed70ffca7 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_881ed70ffca7 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_881ed70ffca7 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_881ed70ffca7 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_881ed70ffca7 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_5fe6dbad789c kg:authored kg:msg_120ebeced984 .
+kg:msg_120ebeced984 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_120ebeced984 kg:hasCommunicativeFunction kg:CommunicativeFunction_ridicule .
+kg:msg_120ebeced984 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_120ebeced984 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_120ebeced984 kg:invokesNarrativeFrame kg:NarrativeFrame_weakness_cowardice .
+kg:msg_120ebeced984 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_120ebeced984 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_03af5d943c53 kg:authored kg:msg_d53b667e1756 .
+kg:msg_d53b667e1756 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_d53b667e1756 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_d53b667e1756 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_d53b667e1756 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_d53b667e1756 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_f18a745d7a3b kg:authored kg:msg_54b339827730 .
+kg:msg_54b339827730 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_54b339827730 kg:hasCommunicativeFunction kg:CommunicativeFunction_security_claim .
+kg:msg_54b339827730 kg:hasCommunicativeFunction kg:CommunicativeFunction_policy_objection .
+kg:msg_54b339827730 kg:expressesAffectiveStance kg:AffectiveStance_alarm .
+kg:msg_54b339827730 kg:invokesNarrativeFrame kg:NarrativeFrame_ceasefire_as_security_risk .
+kg:msg_54b339827730 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_54b339827730 kg:targetsActorOrObject kg:PoliticalTarget_ceasefire .
+kg:msg_54b339827730 kg:targetsActorOrObject kg:PoliticalTarget_iran .
+kg:user_68c7f72007f4 kg:authored kg:msg_0c87306fae37 .
+kg:msg_0c87306fae37 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_0c87306fae37 kg:hasCommunicativeFunction kg:CommunicativeFunction_insult .
+kg:msg_0c87306fae37 kg:expressesAffectiveStance kg:AffectiveStance_contempt .
+kg:msg_0c87306fae37 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_0c87306fae37 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+kg:user_35765417c238 kg:authored kg:msg_adc24508f524 .
+kg:msg_adc24508f524 kg:repliesTo kg:msg_0f3011598680 .
+kg:msg_adc24508f524 kg:hasCommunicativeFunction kg:CommunicativeFunction_accusation .
+kg:msg_adc24508f524 kg:expressesAffectiveStance kg:AffectiveStance_betrayal .
+kg:msg_adc24508f524 kg:expressesAffectiveStance kg:AffectiveStance_anger .
+kg:msg_adc24508f524 kg:invokesNarrativeFrame kg:NarrativeFrame_betrayal_sellout .
+kg:msg_adc24508f524 kg:takesPolicyPosition kg:PolicyPosition_opposes_ceasefire .
+kg:msg_adc24508f524 kg:targetsActorOrObject kg:PoliticalTarget_trump .
+
+#################################################################
+# Edge metadata
+#################################################################
+
+kg:edge_00001 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_664099e25527 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_0f3011598680 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00002 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0f3011598680 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_reported_claim ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0f3011598680 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00003 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0f3011598680 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_diplomatic_breakthrough ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0f3011598680 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00004 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0f3011598680 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0f3011598680 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00005 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0f3011598680 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_iran ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0f3011598680 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00006 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0f3011598680 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0f3011598680 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00007 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_f09b1d39f922 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_9e66c181abd0 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00008 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00009 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_ridicule ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00010 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00011 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00012 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_weakness_cowardice ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00013 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00014 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_9e66c181abd0 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_9e66c181abd0 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00015 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_01962454923c ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_8af9c24091d8 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_8af9c24091d8 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00016 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_8af9c24091d8 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_8af9c24091d8 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00017 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_8af9c24091d8 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_8af9c24091d8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00018 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_8af9c24091d8 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_8af9c24091d8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00019 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_8af9c24091d8 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_8af9c24091d8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00020 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_8af9c24091d8 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_8af9c24091d8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00021 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_5ef0e3c07ba4 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_fba023abfe7a ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "sender_hash" .
+
+kg:edge_00022 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_fba023abfe7a ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00023 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_fba023abfe7a ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_ridicule ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00024 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_fba023abfe7a ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00025 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_fba023abfe7a ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00026 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_fba023abfe7a ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00027 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_fba023abfe7a ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_fba023abfe7a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00028 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_a6fb4c680764 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_b01b521b3509 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00029 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00030 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_moral_condemnation ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00031 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_anger ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00032 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_disgust ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00033 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_betrayal_sellout ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00034 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00035 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00036 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_b01b521b3509 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_b01b521b3509 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00037 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_27715ed5fe1e ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_81e37b2d3af1 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_81e37b2d3af1 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00038 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_81e37b2d3af1 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_81e37b2d3af1 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00039 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_81e37b2d3af1 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_81e37b2d3af1 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00040 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_81e37b2d3af1 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_81e37b2d3af1 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00041 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_81e37b2d3af1 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_81e37b2d3af1 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00042 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_81e37b2d3af1 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_81e37b2d3af1 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00043 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_4275bc53f366 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_d1869dff46e8 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00044 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d1869dff46e8 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00045 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d1869dff46e8 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00046 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d1869dff46e8 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00047 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d1869dff46e8 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_disgust ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00048 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d1869dff46e8 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00049 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d1869dff46e8 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d1869dff46e8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00050 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_92b73beea809 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_50b4e8950d7d ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "sender_hash" .
+
+kg:edge_00051 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_50b4e8950d7d ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00052 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_50b4e8950d7d ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_emotional_rejection ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00053 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_50b4e8950d7d ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_alarm ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00054 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_50b4e8950d7d ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_frustration ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00055 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_50b4e8950d7d ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00056 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_50b4e8950d7d ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_50b4e8950d7d ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00057 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_5fe6dbad789c ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_2289d68996cb ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_2289d68996cb ;
+    kg:basis "sender_hash" .
+
+kg:edge_00058 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2289d68996cb ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_2289d68996cb ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00059 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2289d68996cb ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2289d68996cb ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00060 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2289d68996cb ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_anger ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2289d68996cb ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00061 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2289d68996cb ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2289d68996cb ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00062 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2289d68996cb ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2289d68996cb ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00063 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_a8aa8287270c ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_14f9c83afefd ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "sender_hash" .
+
+kg:edge_00064 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00065 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_ridicule ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00066 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00067 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00068 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_weakness_cowardice ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00069 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00070 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_14f9c83afefd ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_14f9c83afefd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00071 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_958eabf2cb89 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_f57647b5c3fd ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "sender_hash" .
+
+kg:edge_00072 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_f57647b5c3fd ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00073 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_f57647b5c3fd ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00074 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_f57647b5c3fd ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_anger ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00075 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_f57647b5c3fd ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00076 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_f57647b5c3fd ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00077 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_f57647b5c3fd ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_f57647b5c3fd ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00078 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_35765417c238 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_750d19579c3b ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_750d19579c3b ;
+    kg:basis "sender_hash" .
+
+kg:edge_00079 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_750d19579c3b ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_750d19579c3b ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00080 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_750d19579c3b ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_750d19579c3b ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00081 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_750d19579c3b ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_anger ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_750d19579c3b ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00082 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_750d19579c3b ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_750d19579c3b ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00083 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_750d19579c3b ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_750d19579c3b ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00084 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_ac0432182859 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_e05c21f02391 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00085 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_e05c21f02391 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00086 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_e05c21f02391 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_hostile_wish ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00087 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_e05c21f02391 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_anger ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00088 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_e05c21f02391 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_hatred ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00089 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_e05c21f02391 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00090 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_e05c21f02391 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_e05c21f02391 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00091 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_f4daa163e06a ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_2b080e8865c9 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_2b080e8865c9 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00092 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2b080e8865c9 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_2b080e8865c9 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00093 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2b080e8865c9 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_interpretation ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2b080e8865c9 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00094 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2b080e8865c9 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_ultimatum_frame ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2b080e8865c9 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00095 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2b080e8865c9 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2b080e8865c9 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00096 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_2b080e8865c9 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_2b080e8865c9 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00097 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_48d58d92c98f ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_c3c599ebddb8 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00098 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00099 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_ridicule ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00100 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00101 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_frustration ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00102 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_military_force_as_necessary_resolve ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00103 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_supports_attack ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00104 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00105 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c3c599ebddb8 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c3c599ebddb8 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00106 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_365c449a7c62 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_802e323d8751 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00107 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_802e323d8751 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00108 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_802e323d8751 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00109 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_802e323d8751 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00110 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_802e323d8751 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_weakness_cowardice ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00111 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_802e323d8751 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00112 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_802e323d8751 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_802e323d8751 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00113 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_9ebf45868bd0 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_c4d3ad62fe30 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00114 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c4d3ad62fe30 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00115 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c4d3ad62fe30 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00116 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c4d3ad62fe30 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00117 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c4d3ad62fe30 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_weakness_cowardice ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00118 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c4d3ad62fe30 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00119 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_c4d3ad62fe30 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_c4d3ad62fe30 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00120 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_47cb22e3f703 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_88c49f551626 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00121 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00122 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00123 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_disgust ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00124 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00125 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_weakness_cowardice ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00126 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00127 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_88c49f551626 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_88c49f551626 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00128 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_02abc0fd24e7 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_01ead0590a3a ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_01ead0590a3a ;
+    kg:basis "sender_hash" .
+
+kg:edge_00129 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_01ead0590a3a ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_01ead0590a3a ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00130 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_01ead0590a3a ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_emergency_question ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_01ead0590a3a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00131 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_01ead0590a3a ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_frustration ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_01ead0590a3a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00132 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_01ead0590a3a ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_01ead0590a3a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00133 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_01ead0590a3a ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_schoolroutine ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_01ead0590a3a ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00134 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_4dfaf9b25088 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_618b1cea9292 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_618b1cea9292 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00135 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_618b1cea9292 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_618b1cea9292 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00136 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_618b1cea9292 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_sarcasm ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_618b1cea9292 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00137 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_618b1cea9292 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_frustration ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_618b1cea9292 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00138 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_618b1cea9292 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_618b1cea9292 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00139 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_618b1cea9292 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_618b1cea9292 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00140 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_e631e601cbc0 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_881ed70ffca7 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_881ed70ffca7 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00141 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_881ed70ffca7 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_881ed70ffca7 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00142 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_881ed70ffca7 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_881ed70ffca7 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00143 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_881ed70ffca7 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_881ed70ffca7 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00144 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_881ed70ffca7 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_881ed70ffca7 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00145 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_881ed70ffca7 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_881ed70ffca7 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00146 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_5fe6dbad789c ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_120ebeced984 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00147 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00148 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_ridicule ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00149 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00150 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00151 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_weakness_cowardice ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00152 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00153 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_120ebeced984 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_120ebeced984 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00154 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_03af5d943c53 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_d53b667e1756 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_d53b667e1756 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00155 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d53b667e1756 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_d53b667e1756 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00156 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d53b667e1756 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d53b667e1756 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00157 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d53b667e1756 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d53b667e1756 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00158 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d53b667e1756 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d53b667e1756 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00159 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_d53b667e1756 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_d53b667e1756 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00160 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_f18a745d7a3b ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_54b339827730 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00161 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00162 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_security_claim ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00163 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_policy_objection ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00164 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_alarm ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00165 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_ceasefire_as_security_risk ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00166 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00167 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00168 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_54b339827730 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_iran ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_54b339827730 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00169 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_68c7f72007f4 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_0c87306fae37 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_0c87306fae37 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00170 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0c87306fae37 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_0c87306fae37 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00171 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0c87306fae37 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_insult ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0c87306fae37 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00172 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0c87306fae37 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_contempt ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0c87306fae37 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00173 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0c87306fae37 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0c87306fae37 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00174 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_0c87306fae37 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_0c87306fae37 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00175 a kg:GraphEdge ;
+    kg:edgeSubject kg:user_35765417c238 ;
+    kg:edgePredicate kg:authored ;
+    kg:edgeObject kg:msg_adc24508f524 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "sender_hash" .
+
+kg:edge_00176 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:repliesTo ;
+    kg:edgeObject kg:msg_0f3011598680 ;
+    kg:edgeType "Structural" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "telegram_reply_link" .
+
+kg:edge_00177 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:hasCommunicativeFunction ;
+    kg:edgeObject kg:CommunicativeFunction_accusation ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00178 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_betrayal ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00179 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:expressesAffectiveStance ;
+    kg:edgeObject kg:AffectiveStance_anger ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00180 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:invokesNarrativeFrame ;
+    kg:edgeObject kg:NarrativeFrame_betrayal_sellout ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00181 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:takesPolicyPosition ;
+    kg:edgeObject kg:PolicyPosition_opposes_ceasefire ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+
+kg:edge_00182 a kg:GraphEdge ;
+    kg:edgeSubject kg:msg_adc24508f524 ;
+    kg:edgePredicate kg:targetsActorOrObject ;
+    kg:edgeObject kg:PoliticalTarget_trump ;
+    kg:edgeType "SemanticCandidate" ;
+    kg:messagePublicId kg:msg_adc24508f524 ;
+    kg:basis "temporary_auto_approved_candidate_code" .
+

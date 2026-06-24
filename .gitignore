@@ -48,3 +48,6 @@ scripts/*
 !scripts/09_create_project_codebook.py
 !scripts/13_export_semantic_graph_to_rdf.py
 !scripts/14_export_gephi_files.py
+# Public visualization/export scripts
+!scripts/18_export_neo4j_schema_cypher.py
+!scripts/19_export_neo4j_sample_graph_cypher.py

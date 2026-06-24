@@ -51,3 +51,10 @@ scripts/*
 # Public visualization/export scripts
 !scripts/18_export_neo4j_schema_cypher.py
 !scripts/19_export_neo4j_sample_graph_cypher.py
+
+# Local Gephi scratch exports
+outputs/public/gephi_*
+scripts/14_export_gephi_files.py
+scripts/15_export_gephi_concept_view.py
+scripts/16_export_gexf_presentation_view.py
+scripts/17_export_gexf_schema_view_with_edge_labels.py
